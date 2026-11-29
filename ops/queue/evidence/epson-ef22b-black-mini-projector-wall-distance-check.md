@@ -15,3 +15,6 @@ ProjectorCentral EpiqVision Mini EF22 평가 | https://www.projectorcentral.com/
 Original source captures and search research: _mac/shop/20261128-1920. Official ref: channel-ops/ops/content/shop-20261128-1920/ref-wo.jpg (epson.com.au EF-22B image).
 Spec values (30-150in, throw ratio 1.00-1.82, 1,000 lm, Full HD, Google TV, HDMI ARC) from Epson Ireland EF-22B page and Epson spec sheet; 360/150 degree stand from Epson Korea page; size/weight and 100in at about 2.2m, moire, 31-32dB, 61ms input lag from ProjectorCentral EF22/EF-22N review (US model, not measured here). Remote-control inclusion not asserted: Coupang attribute says not included; US review says included. No price, stock, performance or first-hand claims.
 All chosen originals individually inspected via read_file.
+
+
+SHOP 20261129-1300 native recheck 2026-11-29T04:02:32.812Z: 엡손 가정용 미니 빔 프로젝터 | EF-22B | 8412630480 - 24325427694; enabled buy observed. Ordinary source https://www.coupang.com/vp/products/8412630480?itemId=24325427694&vendorItemId=93651050280. Own affiliate never opened. Capture rebuild-202610/_mac/shop/20261129-1300/epson-ef22b-black-mini-projector-wall-distance-check-native.txt.

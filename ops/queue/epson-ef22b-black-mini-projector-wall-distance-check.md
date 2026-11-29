@@ -16,7 +16,7 @@ product:
   provider: coupang
   url: https://link.coupang.com/a/i2SC80PyUe
   landingHost: www.coupang.com
-  verifiedAt: "2026-11-28T10:33:02Z"
+  verifiedAt: "2026-11-29T04:02:32Z"
   evidence: ops/queue/evidence/epson-ef22b-black-mini-projector-wall-distance-check.md
 images:
   - src: /images/picks/epson-ef22b-black-mini-projector-wall-distance-check/wo-hero.webp
