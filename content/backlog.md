@@ -93,3 +93,5 @@
 | epson-ef22b-black-mini-projector-wall-distance-check | pick | queued | EF-22B 미니빔, 벽까지 거리부터 재야 할까요? | SHOP 2026-11-28 19:20; six inspected photos; publication pending |
 
 | jbl-sb510mk2-built-in-woofer-usb-service-check | pick | queued | JBL SB510 MK2, 우퍼 상자 없이 USB로 연결할까요? | SHOP 2026-11-29 13:00; six inspected photos; publication pending |
+
+| artmu-noble-hdmi21-2m-48gbps-certification-check | pick | queued | 아트뮤 NOBLE HDMI 2.1 2m, 일반 케이블과 무엇이 다를까요? | SHOP 2026-12-01 13:00 (owner gemini); six inspected chatgpt-web photos; buy-now; coupangChannel whereonott; publication pending |

@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "slug": "artmu-noble-hdmi21-2m-48gbps-certification-check",
+    "sourceURL": "https://www.coupang.com/vp/products/8527334762?itemId=24690555370&vendorItemId=93032300155",
+    "issuedURI": "https://link.coupang.com/a/i7ql1fSgGy",
+    "coupangChannel": "whereonott",
+    "productTier": "buy-now",
+    "productName": "아트뮤 ULTRA HIGH SPEED HDMI 2.1 인증 케이블 NOBLE 블랙 2m 1개",
+    "option": "블랙 / 2m × 1개 / 모델명·품번 HN2120",
+    "verifyTokens": [
+      "아트뮤 ULTRA HIGH SPEED HDMI 2.1 인증 케이블 NOBLE 블랙 2m 1개",
+      "8527334762 - 24690555370",
+      "HN2120"
+    ],
+    "file": "ops/queue/artmu-noble-hdmi21-2m-48gbps-certification-check.md",
+    "manuscript": "ops/queue/artmu-noble-hdmi21-2m-48gbps-certification-check.md",
+    "evidence": "ops/queue/evidence/artmu-noble-hdmi21-2m-48gbps-certification-check.md",
+    "images": [
+      "ops/queue/images/artmu-noble-hdmi21-2m-48gbps-certification-check/wo-hero.webp",
+      "ops/queue/images/artmu-noble-hdmi21-2m-48gbps-certification-check/wo-plug.webp",
+      "ops/queue/images/artmu-noble-hdmi21-2m-48gbps-certification-check/wo-tvport.webp",
+      "ops/queue/images/artmu-noble-hdmi21-2m-48gbps-certification-check/wo-soundbar.webp",
+      "ops/queue/images/artmu-noble-hdmi21-2m-48gbps-certification-check/wo-coil.webp",
+      "ops/queue/images/artmu-noble-hdmi21-2m-48gbps-certification-check/wo-length.webp"
+    ],
+    "preparedAt": "2026-12-01T04:23:30Z",
+    "verifiedAt": "2026-12-01T04:06:32Z",
+    "creatorSessionId": "agy:20261201-1300",
+    "owner": "gemini",
+    "slot": "20261201-1300-shop"
+  }
+]
