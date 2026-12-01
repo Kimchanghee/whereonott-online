@@ -1,0 +1,49 @@
+{
+  "slug": "camelmount-sbm1-soundbar-bracket-vesa-load-check",
+  "manuscript": "ops/queue/camelmount-sbm1-soundbar-bracket-vesa-load-check.md",
+  "imageProvider": "gemini-web",
+  "jobs": [
+    {
+      "name": "wo-hero.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261201-1920/wo/wo-hero.png",
+      "crop": { "left": 0, "top": 0, "width": 2346, "height": 1564 },
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "wo-bracket.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261201-1920/wo/wo-bracket.png",
+      "crop": { "left": 0, "top": 0, "width": 2346, "height": 1564 },
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "wo-vesa.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261201-1920/wo/wo-vesa.png",
+      "crop": { "left": 0, "top": 0, "width": 2346, "height": 1564 },
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "wo-bottom.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261201-1920/wo/wo-bottom.png",
+      "crop": { "left": 0, "top": 0, "width": 2346, "height": 1564 },
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "wo-top.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261201-1920/wo/wo-top.png",
+      "crop": { "left": 0, "top": 0, "width": 2346, "height": 1564 },
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "wo-measure.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261201-1920/wo/wo-measure.png",
+      "crop": { "left": 0, "top": 0, "width": 2346, "height": 1564 },
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    }
+  ]
+}

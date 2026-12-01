@@ -1,0 +1,35 @@
+{
+  "builtAt": "2026-12-01T10:59:04.576Z",
+  "dims": {
+    "wo-hero.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 41964
+    },
+    "wo-bracket.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 109650
+    },
+    "wo-vesa.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 139530
+    },
+    "wo-bottom.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 69338
+    },
+    "wo-top.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 48590
+    },
+    "wo-measure.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 81006
+    }
+  }
+}

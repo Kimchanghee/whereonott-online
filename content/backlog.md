@@ -95,3 +95,5 @@
 | jbl-sb510mk2-built-in-woofer-usb-service-check | pick | queued | JBL SB510 MK2, 우퍼 상자 없이 USB로 연결할까요? | SHOP 2026-11-29 13:00; six inspected photos; publication pending |
 
 | artmu-noble-hdmi21-2m-48gbps-certification-check | pick | queued | 아트뮤 NOBLE HDMI 2.1 2m, 일반 케이블과 무엇이 다를까요? | SHOP 2026-12-01 13:00 (owner gemini); six inspected chatgpt-web photos; buy-now; coupangChannel whereonott; publication pending |
+
+| camelmount-sbm1-soundbar-bracket-vesa-load-check | pick | queued | 카멜마운트 사운드바 거치대 SBM1, 우리 집 TV에 맞을까요? | SHOP 2026-12-01 19:20 (owner gemini); six inspected gemini-web photos; buy-now; coupangChannel whereonott; dry-run passed |
