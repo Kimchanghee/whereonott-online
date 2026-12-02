@@ -1,0 +1,35 @@
+{
+  "builtAt": "2026-12-02T04:16:08.213Z",
+  "dims": {
+    "wo-hero.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 116902
+    },
+    "wo-ports.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 89486
+    },
+    "wo-power.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 89432
+    },
+    "wo-switch.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 85344
+    },
+    "wo-cables.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 90980
+    },
+    "wo-console.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 96796
+    }
+  }
+}

@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "slug": "ugreen-cm561-hdmi21-2in1-switch-cable-power-check",
+    "sourceURL": "https://www.coupang.com/vp/products/8448473725?itemId=24440472369&vendorItemId=91454531625",
+    "issuedURI": "https://link.coupang.com/a/i85imXRLOe",
+    "coupangChannel": "whereonott",
+    "productTier": "buy-now",
+    "productName": "UGREEN 유그린 HDMI 2.1 2대1 양방향 스위치 8K60Hz 4K120Hz 셀렉터 PC Xbox시리즈X/S PS5/4 TV박스/스틱 닌텐도 스위치 애플TV 노트북 어댑터용",
+    "option": "그레이 / CM561 × 1개",
+    "verifyTokens": [
+      "UGREEN 유그린 HDMI 2.1 2대1 양방향 스위치",
+      "8448473725 - 24440472369",
+      "CM561 × 1개"
+    ],
+    "file": "ops/queue/ugreen-cm561-hdmi21-2in1-switch-cable-power-check.md",
+    "manuscript": "ops/queue/ugreen-cm561-hdmi21-2in1-switch-cable-power-check.md",
+    "evidence": "ops/queue/evidence/ugreen-cm561-hdmi21-2in1-switch-cable-power-check.md",
+    "images": [
+      "ops/queue/images/ugreen-cm561-hdmi21-2in1-switch-cable-power-check/wo-hero.webp",
+      "ops/queue/images/ugreen-cm561-hdmi21-2in1-switch-cable-power-check/wo-ports.webp",
+      "ops/queue/images/ugreen-cm561-hdmi21-2in1-switch-cable-power-check/wo-power.webp",
+      "ops/queue/images/ugreen-cm561-hdmi21-2in1-switch-cable-power-check/wo-switch.webp",
+      "ops/queue/images/ugreen-cm561-hdmi21-2in1-switch-cable-power-check/wo-cables.webp",
+      "ops/queue/images/ugreen-cm561-hdmi21-2in1-switch-cable-power-check/wo-console.webp"
+    ],
+    "preparedAt": "2026-12-02T04:16:30Z",
+    "verifiedAt": "2026-12-02T04:06:58Z",
+    "creatorSessionId": "agy:20261202-1300",
+    "owner": "gemini",
+    "slot": "20261202-1300-shop",
+    "imageProvider": "chatgpt-web"
+  }
+]

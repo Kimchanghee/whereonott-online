@@ -97,3 +97,5 @@
 | artmu-noble-hdmi21-2m-48gbps-certification-check | pick | queued | 아트뮤 NOBLE HDMI 2.1 2m, 일반 케이블과 무엇이 다를까요? | SHOP 2026-12-01 13:00 (owner gemini); six inspected chatgpt-web photos; buy-now; coupangChannel whereonott; publication pending |
 
 | camelmount-sbm1-soundbar-bracket-vesa-load-check | pick | queued | 카멜마운트 사운드바 거치대 SBM1, 우리 집 TV에 맞을까요? | SHOP 2026-12-01 19:20 (owner gemini); six inspected gemini-web photos; buy-now; coupangChannel whereonott; dry-run passed |
+
+| ugreen-cm561-hdmi21-2in1-switch-cable-power-check | pick | queued | 유그린 CM561 HDMI 2.1 스위치, 동시 출력 될까요? | SHOP 2026-12-02 13:00 (owner gemini); six inspected chatgpt-web photos; buy-now; coupangChannel whereonott; publication pending |
