@@ -1,0 +1,35 @@
+{
+  "builtAt": "2026-12-03T11:32:10.842Z",
+  "dims": {
+    "wo-hero.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 84562
+    },
+    "wo-ports.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 42074
+    },
+    "wo-console.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 65358
+    },
+    "wo-bar.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 80634
+    },
+    "wo-strap.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 132618
+    },
+    "wo-desk.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 96250
+    }
+  }
+}
