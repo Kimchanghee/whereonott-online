@@ -21,7 +21,7 @@
       "ops/queue/images/codeway-hdmi21-2m-8k-cable-label-port-check/wo-console.webp",
       "ops/queue/images/codeway-hdmi21-2m-8k-cable-label-port-check/wo-bar.webp",
       "ops/queue/images/codeway-hdmi21-2m-8k-cable-label-port-check/wo-strap.webp",
-      "ops/queue/images/codeway-hdmi21-2m-8k-cable-label-port-check/wo-desk.webp"
+      "ops/queue/images/codeway-hdmi21-2m-8k-cable-label-port-check/wo-length.webp"
     ],
     "preparedAt": "2026-12-03T11:32:20Z",
     "verifiedAt": "2026-12-03T11:31:59Z",
@@ -29,6 +29,6 @@
     "owner": "claude",
     "slot": "20261203-1920-shop-makeup",
     "imageProvider": "chatgpt-web",
-    "dryRunPassedAt": "2026-12-03T11:32:54Z"
+    "dryRunPassedAt": "2026-12-03T11:40:09Z"
   }
 ]

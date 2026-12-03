@@ -54,8 +54,8 @@ images:
     credit: 편집팀 제작 (단자·배선 장면)
     width: 1280
     height: 853
-  - src: /images/picks/codeway-hdmi21-2m-8k-cable-label-port-check/wo-desk.webp
-    alt: 책상 위 노트북 어댑터와 모니터 뒷면을 HDMI 케이블로 연결한 모습
+  - src: /images/picks/codeway-hdmi21-2m-8k-cable-label-port-check/wo-length.webp
+    alt: TV와 게임기 사이 원목 거실장 위에 펼쳐 둔 HDMI 케이블 양끝 플러그와 줄자
     role: context
     rights: generated
     credit: 편집팀 제작 (단자·배선 장면)
@@ -113,14 +113,14 @@ HDMI 2.1 규격에서 나온 Ultra High Speed HDMI Cable은 최대 48Gbps 대역
 ## 2m 길이는 거실과 책상에서 어떻게 남나요?
 길이는 두 단자 사이의 직선 거리가 아니라 케이블이 지나가는 길로 잽니다. TV 뒤에서 아래 선반으로 내려갔다가 옆으로 도는 배치라면 생각보다 빨리 모자랍니다. 줄자를 실제 경로대로 대어 보고, 단자 앞에서 부드럽게 휘어질 여유를 남기세요.
 
+<figure class="fig"><img src="/images/picks/codeway-hdmi21-2m-8k-cable-label-port-check/wo-length.webp" alt="TV와 게임기 사이 원목 거실장 위에 펼쳐 둔 HDMI 케이블 양끝 플러그와 줄자" width="1280" height="853" loading="lazy" decoding="async"><figcaption>양쪽 플러그를 펼쳐 두고 실제 배선 경로를 줄자로 재어 보는 장면</figcaption></figure>
+
 <figure class="fig"><img src="/images/picks/codeway-hdmi21-2m-8k-cable-label-port-check/wo-strap.webp" alt="둥글게 감은 검은 직조 HDMI 케이블과 옆에 놓인 케이블 정리 끈, 투명 단자 덮개" width="1280" height="853" loading="lazy" decoding="async"><figcaption>남는 길이는 크게 감아 정리하기. 끈과 덮개는 정리용 예시</figcaption></figure>
 
 짧은 거리에 쓰면 길이가 남습니다. 단자 바로 앞에서 급하게 꺾지 말고 크게 둥글려 정리하면 커넥터에 힘이 덜 걸립니다.
 
 ## 책상에서 노트북과 모니터를 연결해도 되나요?
 노트북과 모니터에 모두 HDMI 단자가 있으면 그대로 꽂는 구성입니다. USB-C 단자만 있는 노트북은 영상 출력을 지원하는지 확인한 뒤 변환 어댑터를 거쳐야 합니다. 어댑터가 지원하는 해상도와 재생률이 케이블보다 낮으면 그 값이 화면의 한계가 됩니다.
-
-<figure class="fig"><img src="/images/picks/codeway-hdmi21-2m-8k-cable-label-port-check/wo-desk.webp" alt="책상 위 노트북 어댑터와 모니터 뒷면을 HDMI 케이블로 연결한 모습" width="1280" height="853" loading="lazy" decoding="async"><figcaption>HDMI 단자가 없는 노트북은 어댑터가 하나 더 필요한 구성</figcaption></figure>
 
 ## 어떤 경우에는 다른 케이블을 골라야 하나요?
 두 기기가 2m보다 멀거나 벽 속으로 길게 매립해야 한다면 이 옵션은 맞지 않습니다. 인증 라벨이 확인된 케이블이 필요한 경우에는 [아트뮤 48Gbps 인증 표기 확인 글](/picks/artmu-noble-hdmi21-2m-48gbps-certification-check/)처럼 인증을 내세운 상품과 비교해 보세요. 사운드바 연결이 목적이라면 [사운드바 eARC 가이드](/guides/soundbar-earc/)에서 TV 쪽 조건을 먼저 확인하면 좋습니다.

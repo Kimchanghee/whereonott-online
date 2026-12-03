@@ -34,13 +34,14 @@
       "verdict": "accepted_read_file"
     },
     {
-      "name": "wo-desk.webp",
-      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/wo/wo-desk.png",
+      "name": "wo-length.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/wo/wo-length2.png",
       "width": 1280,
       "verdict": "accepted_read_file"
     }
   ],
   "rejected": [
-    "wo-length (plug ends look like USB-A)"
+    "wo-length (plug ends look like USB-A)",
+    "wo-desk (monitor-end plug not seated)"
   ]
 }
