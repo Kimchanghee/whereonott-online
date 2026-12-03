@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "slug": "britz-ba-r9-usb-soundbar-tv-3-5mm-check",
+    "sourceURL": "https://www.coupang.com/vp/products/1020744?itemId=4313779",
+    "issuedURI": "https://link.coupang.com/a/jaKfn56f36",
+    "coupangChannel": "whereonott",
+    "productTier": "buy-now",
+    "productName": "브리츠 USB 사운드바",
+    "option": "모델명 BA-R9 / 블랙",
+    "verifyTokens": [
+      "브리츠 USB 사운드바",
+      "1020744 - 4313779",
+      "BA-R9"
+    ],
+    "file": "ops/queue/britz-ba-r9-usb-soundbar-tv-3-5mm-check.md",
+    "manuscript": "ops/queue/britz-ba-r9-usb-soundbar-tv-3-5mm-check.md",
+    "evidence": "ops/queue/evidence/britz-ba-r9-usb-soundbar-tv-3-5mm-check.md",
+    "images": [
+      "ops/queue/images/britz-ba-r9-usb-soundbar-tv-3-5mm-check/wo-hero.webp",
+      "ops/queue/images/britz-ba-r9-usb-soundbar-tv-3-5mm-check/wo-front.webp",
+      "ops/queue/images/britz-ba-r9-usb-soundbar-tv-3-5mm-check/wo-rear.webp",
+      "ops/queue/images/britz-ba-r9-usb-soundbar-tv-3-5mm-check/wo-size.webp",
+      "ops/queue/images/britz-ba-r9-usb-soundbar-tv-3-5mm-check/wo-power.webp",
+      "ops/queue/images/britz-ba-r9-usb-soundbar-tv-3-5mm-check/wo-desk.webp"
+    ],
+    "preparedAt": "2026-12-03T04:22:00Z",
+    "verifiedAt": "2026-12-03T04:14:58Z",
+    "creatorSessionId": "claude:20261203-1300",
+    "owner": "claude",
+    "slot": "20261203-1300-shop",
+    "imageProvider": "chatgpt-web"
+  }
+]

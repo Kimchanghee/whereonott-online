@@ -1,0 +1,35 @@
+{
+  "builtAt": "2026-12-03T04:15:22.513Z",
+  "dims": {
+    "wo-hero.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 109642
+    },
+    "wo-front.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 57644
+    },
+    "wo-rear.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 67286
+    },
+    "wo-size.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 96370
+    },
+    "wo-power.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 33896
+    },
+    "wo-desk.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 96442
+    }
+  }
+}

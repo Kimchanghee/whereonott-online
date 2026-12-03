@@ -99,3 +99,5 @@
 | camelmount-sbm1-soundbar-bracket-vesa-load-check | pick | queued | 카멜마운트 사운드바 거치대 SBM1, 우리 집 TV에 맞을까요? | SHOP 2026-12-01 19:20 (owner gemini); six inspected gemini-web photos; buy-now; coupangChannel whereonott; dry-run passed |
 
 | ugreen-cm561-hdmi21-2in1-switch-cable-power-check | pick | queued | 유그린 CM561 HDMI 2.1 스위치, 동시 출력 될까요? | SHOP 2026-12-02 13:00 (owner gemini); six inspected chatgpt-web photos; buy-now; coupangChannel whereonott; publication pending |
+
+| britz-ba-r9-usb-soundbar-tv-3-5mm-check | pick | queued | 브리츠 BA-R9 사운드바, TV에 연결해도 될까요? | SHOP 2026-12-03 13:00 (owner claude, takeover claude_from_gemini); six inspected chatgpt-web photos; buy-now; coupangChannel whereonott; dry-run pending |
