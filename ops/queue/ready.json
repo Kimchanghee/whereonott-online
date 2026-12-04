@@ -28,6 +28,8 @@
       "27656683 - 106790628",
       "5m"
     ],
-    "verifiedAt": "2026-12-04T16:01:00Z"
+    "verifiedAt": "2026-12-04T16:01:00Z",
+    "dryRunPassedAt": "2026-12-04T16:11:45Z",
+    "dryRunReceipt": "rebuild-202610/_mac/bridge/results/20261204-1300mk-dry-ws2.json"
   }
 ]
