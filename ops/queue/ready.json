@@ -31,5 +31,38 @@
     "verifiedAt": "2026-12-04T16:01:00Z",
     "dryRunPassedAt": "2026-12-04T16:11:45Z",
     "dryRunReceipt": "rebuild-202610/_mac/bridge/results/20261204-1300mk-dry-ws2.json"
+  },
+  {
+    "slug": "vention-aiuh0-hdmi-female-coupler-cable-extend-check",
+    "file": "ops/queue/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
+    "manuscript": "ops/queue/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
+    "evidence": "ops/queue/evidence/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
+    "images": [
+      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-hero.webp",
+      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-socket.webp",
+      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-align.webp",
+      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-back.webp",
+      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-desk.webp",
+      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-drawer.webp"
+    ],
+    "preparedAt": "2026-12-04T16:25:00Z",
+    "verifiedAt": "2026-12-04T16:25:00Z",
+    "creatorSessionId": "claude-cli:20261204-1920",
+    "owner": "claude",
+    "slot": "20261204-1920-shop-makeup",
+    "imageProvider": "chatgpt-web",
+    "sourceURL": "https://www.coupang.com/vp/products/7041047270?itemId=17412394077&vendorItemId=84581713698",
+    "issuedURI": "https://link.coupang.com/a/jdfgIVl4Gi",
+    "coupangChannel": "whereonott",
+    "productTier": "core",
+    "productName": "벤션 8K HDMI F to F 연장 젠더 커플러",
+    "option": "AIUH0 × 1개",
+    "verifyTokens": [
+      "벤션 8K HDMI F to F",
+      "7041047270 - 17412394077",
+      "AIUH0"
+    ],
+    "dryRunPassedAt": "2026-12-04T16:32:43Z",
+    "dryRunReceipt": "local node/pwsh dry run (claude CLI 20261204-1920 makeup), gate pass"
   }
 ]

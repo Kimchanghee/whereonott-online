@@ -1,0 +1,55 @@
+{
+ "slug": "vention-aiuh0-hdmi-female-coupler-cable-extend-check",
+ "manuscript": "ops/queue/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
+ "imageProvider": "chatgpt-web",
+ "jobs": [
+  {
+   "name": "wo-hero.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/c1.jpg",
+   "sha256": "8ff3fdde325392e0923a234d018992dffea01cfdba4a1b07ab7b155f3fb90de1",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  },
+  {
+   "name": "wo-socket.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/c2.jpg",
+   "sha256": "75889c5e1abb10c9bd90dcdd58004279edbf5a64e6816e16473d4fd3400adeec",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  },
+  {
+   "name": "wo-align.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/c3.jpg",
+   "sha256": "af82f7039ac002d4dbda8931e38cd81214889545e068cf65706e4bd04ec3df36",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  },
+  {
+   "name": "wo-back.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/c4.jpg",
+   "sha256": "2477f9b3cb2ed344729d17f34efcc45bec7f0aa84827b923ae39c841e29d8997",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  },
+  {
+   "name": "wo-desk.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/c5.jpg",
+   "sha256": "afcfcbe87faf2cd0152729bf2c466e05464c11f58f842d5319dd4cc6fccfd658",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  },
+  {
+   "name": "wo-drawer.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/c6.jpg",
+   "sha256": "cd9332f1c709af65705244a5021fae1aff796f6f09cdf39ad5aaf504b7d53420",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  }
+ ]
+}

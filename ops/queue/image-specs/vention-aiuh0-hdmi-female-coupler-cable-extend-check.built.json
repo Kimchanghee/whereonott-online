@@ -1,0 +1,35 @@
+{
+  "builtAt": "2026-12-04T16:31:33.283Z",
+  "dims": {
+    "wo-hero.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 80990
+    },
+    "wo-socket.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 131350
+    },
+    "wo-align.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 159746
+    },
+    "wo-back.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 72196
+    },
+    "wo-desk.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 80018
+    },
+    "wo-drawer.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 123916
+    }
+  }
+}
