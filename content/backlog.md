@@ -102,3 +102,4 @@
 
 | britz-ba-r9-usb-soundbar-tv-3-5mm-check | pick | queued | 브리츠 BA-R9 사운드바, TV에 연결해도 될까요? | SHOP 2026-12-03 13:00 (owner claude, takeover claude_from_gemini); six inspected chatgpt-web photos; buy-now; coupangChannel whereonott; dry-run passed |
 | codeway-hdmi21-2m-8k-cable-label-port-check | pick | queued | 코드웨이 HDMI 2.1 케이블 2m, PS5·eARC에 써도 될까요? | SHOP 2026-12-03 19:20 makeup (owner claude, takeover claude_from_gemini); inspected chatgpt-web photos; buy-now; coupangChannel whereonott |
+| vention-aabij-hdmi20-5m-4k60-tv-wiring-check | pick | queued | 벤션 HDMI 케이블 5m, 4K 60Hz TV 배선에 맞을까요? | SHOP 2026-12-04 13:00 makeup (owner claude, takeover claude_from_gemini); inspected chatgpt-web photos; buy-now; coupangChannel whereonott |
