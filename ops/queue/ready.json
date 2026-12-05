@@ -1,38 +1,5 @@
 [
   {
-    "slug": "vention-aabij-hdmi20-5m-4k60-tv-wiring-check",
-    "file": "ops/queue/vention-aabij-hdmi20-5m-4k60-tv-wiring-check.md",
-    "manuscript": "ops/queue/vention-aabij-hdmi20-5m-4k60-tv-wiring-check.md",
-    "evidence": "ops/queue/evidence/vention-aabij-hdmi20-5m-4k60-tv-wiring-check.md",
-    "images": [
-      "ops/queue/images/vention-aabij-hdmi20-5m-4k60-tv-wiring-check/wo-hero.webp",
-      "ops/queue/images/vention-aabij-hdmi20-5m-4k60-tv-wiring-check/wo-route.webp",
-      "ops/queue/images/vention-aabij-hdmi20-5m-4k60-tv-wiring-check/wo-length.webp",
-      "ops/queue/images/vention-aabij-hdmi20-5m-4k60-tv-wiring-check/wo-desk.webp",
-      "ops/queue/images/vention-aabij-hdmi20-5m-4k60-tv-wiring-check/wo-strap.webp",
-      "ops/queue/images/vention-aabij-hdmi20-5m-4k60-tv-wiring-check/wo-plug.webp"
-    ],
-    "preparedAt": "2026-12-04T16:10:02Z",
-    "creatorSessionId": "claude-cli:20261204-1300",
-    "owner": "claude",
-    "slot": "20261204-1300-shop-makeup",
-    "imageProvider": "chatgpt-web",
-    "sourceURL": "https://www.coupang.com/vp/products/27656683?itemId=106790628",
-    "issuedURI": "https://link.coupang.com/a/jdd2denacm",
-    "coupangChannel": "whereonott",
-    "productTier": "buy-now",
-    "productName": "벤션 아이언실버 4K HDMI 2.0 케이블 5m",
-    "option": "아이언실버 5m (AABIJ) × 1개",
-    "verifyTokens": [
-      "벤션 아이언실버",
-      "27656683 - 106790628",
-      "5m"
-    ],
-    "verifiedAt": "2026-12-04T16:01:00Z",
-    "dryRunPassedAt": "2026-12-04T16:11:45Z",
-    "dryRunReceipt": "rebuild-202610/_mac/bridge/results/20261204-1300mk-dry-ws2.json"
-  },
-  {
     "slug": "vention-aiuh0-hdmi-female-coupler-cable-extend-check",
     "file": "ops/queue/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
     "manuscript": "ops/queue/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
