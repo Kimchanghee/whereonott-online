@@ -104,3 +104,5 @@
 | codeway-hdmi21-2m-8k-cable-label-port-check | pick | queued | 코드웨이 HDMI 2.1 케이블 2m, PS5·eARC에 써도 될까요? | SHOP 2026-12-03 19:20 makeup (owner claude, takeover claude_from_gemini); inspected chatgpt-web photos; buy-now; coupangChannel whereonott |
 | vention-aabij-hdmi20-5m-4k60-tv-wiring-check | pick | queued | 벤션 HDMI 케이블 5m, 4K 60Hz TV 배선에 맞을까요? | SHOP 2026-12-04 13:00 makeup (owner claude, takeover claude_from_gemini); inspected chatgpt-web photos; buy-now; coupangChannel whereonott |
 | vention-aiuh0-hdmi-female-coupler-cable-extend-check | pick | queued | HDMI 케이블 두 개를 잇는 벤션 암암 젠더, 괜찮을까요? | SHOP 2026-12-04 19:20 makeup (owner claude); inspected chatgpt-web photos; productTier core; coupangChannel whereonott |
+
+| nextu-next-2010haoc-hdmi-aoc-10m-direction-check | pick | queued | 넥스트유 HDMI 광케이블 10m, 일반 케이블 대신 써도 될까요? | SHOP 2026-12-05 13:00 (owner claude); six inspected chatgpt-web photos; productTier core; coupangChannel whereonott; publication pending |

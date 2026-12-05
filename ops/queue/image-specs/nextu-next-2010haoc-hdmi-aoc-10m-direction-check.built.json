@@ -1,0 +1,35 @@
+{
+  "builtAt": "2026-12-05T04:18:54.266Z",
+  "dims": {
+    "wo-hero.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 113744
+    },
+    "wo-plug.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 147142
+    },
+    "wo-coil.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 134796
+    },
+    "wo-bend.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 38624
+    },
+    "wo-clip.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 26652
+    },
+    "wo-thick.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 144066
+    }
+  }
+}

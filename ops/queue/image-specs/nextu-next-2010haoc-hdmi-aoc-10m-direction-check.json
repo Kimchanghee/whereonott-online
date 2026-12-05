@@ -1,0 +1,14 @@
+{
+ "slug": "nextu-next-2010haoc-hdmi-aoc-10m-direction-check",
+ "manuscript": "ops/queue/nextu-next-2010haoc-hdmi-aoc-10m-direction-check.md",
+ "imageProvider": "chatgpt-web",
+ "reference": "channel-ops/ops/content/shop-20261205-1300-woo/ref1.jpg (nextu.kr official, product_no=1221)",
+ "jobs": [
+  {"name":"wo-hero.webp","src":"/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-woo/c1.png","width":1280,"verdict":"accepted_read_file","provider":"chatgpt-web"},
+  {"name":"wo-plug.webp","src":"/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-woo/c2.png","width":1280,"verdict":"accepted_read_file","provider":"chatgpt-web"},
+  {"name":"wo-coil.webp","src":"/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-woo/c3.png","width":1280,"verdict":"accepted_read_file","provider":"chatgpt-web"},
+  {"name":"wo-bend.webp","src":"/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-woo/c4.png","width":1280,"verdict":"accepted_read_file","provider":"chatgpt-web"},
+  {"name":"wo-clip.webp","src":"/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-woo/c5.png","width":1280,"verdict":"accepted_read_file","provider":"chatgpt-web"},
+  {"name":"wo-thick.webp","src":"/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-woo/c6.png","width":1280,"verdict":"accepted_read_file","provider":"chatgpt-web"}
+ ]
+}

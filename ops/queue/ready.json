@@ -1,35 +1,66 @@
 [
-  {
-    "slug": "vention-aiuh0-hdmi-female-coupler-cable-extend-check",
-    "file": "ops/queue/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
-    "manuscript": "ops/queue/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
-    "evidence": "ops/queue/evidence/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
-    "images": [
-      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-hero.webp",
-      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-socket.webp",
-      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-align.webp",
-      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-back.webp",
-      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-desk.webp",
-      "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-drawer.webp"
-    ],
-    "preparedAt": "2026-12-04T16:25:00Z",
-    "verifiedAt": "2026-12-04T16:25:00Z",
-    "creatorSessionId": "claude-cli:20261204-1920",
-    "owner": "claude",
-    "slot": "20261204-1920-shop-makeup",
-    "imageProvider": "chatgpt-web",
-    "sourceURL": "https://www.coupang.com/vp/products/7041047270?itemId=17412394077&vendorItemId=84581713698",
-    "issuedURI": "https://link.coupang.com/a/jdfgIVl4Gi",
-    "coupangChannel": "whereonott",
-    "productTier": "core",
-    "productName": "벤션 8K HDMI F to F 연장 젠더 커플러",
-    "option": "AIUH0 × 1개",
-    "verifyTokens": [
-      "벤션 8K HDMI F to F",
-      "7041047270 - 17412394077",
-      "AIUH0"
-    ],
-    "dryRunPassedAt": "2026-12-04T16:32:43Z",
-    "dryRunReceipt": "local node/pwsh dry run (claude CLI 20261204-1920 makeup), gate pass"
-  }
+ {
+  "slug": "vention-aiuh0-hdmi-female-coupler-cable-extend-check",
+  "file": "ops/queue/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
+  "manuscript": "ops/queue/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
+  "evidence": "ops/queue/evidence/vention-aiuh0-hdmi-female-coupler-cable-extend-check.md",
+  "images": [
+   "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-hero.webp",
+   "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-socket.webp",
+   "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-align.webp",
+   "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-back.webp",
+   "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-desk.webp",
+   "ops/queue/images/vention-aiuh0-hdmi-female-coupler-cable-extend-check/wo-drawer.webp"
+  ],
+  "preparedAt": "2026-12-04T16:25:00Z",
+  "verifiedAt": "2026-12-04T16:25:00Z",
+  "creatorSessionId": "claude-cli:20261204-1920",
+  "owner": "claude",
+  "slot": "20261204-1920-shop-makeup",
+  "imageProvider": "chatgpt-web",
+  "sourceURL": "https://www.coupang.com/vp/products/7041047270?itemId=17412394077&vendorItemId=84581713698",
+  "issuedURI": "https://link.coupang.com/a/jdfgIVl4Gi",
+  "coupangChannel": "whereonott",
+  "productTier": "core",
+  "productName": "벤션 8K HDMI F to F 연장 젠더 커플러",
+  "option": "AIUH0 × 1개",
+  "verifyTokens": [
+   "벤션 8K HDMI F to F",
+   "7041047270 - 17412394077",
+   "AIUH0"
+  ],
+  "dryRunPassedAt": "2026-12-04T16:32:43Z",
+  "dryRunReceipt": "local node/pwsh dry run (claude CLI 20261204-1920 makeup), gate pass"
+ },
+ {
+  "slug": "nextu-next-2010haoc-hdmi-aoc-10m-direction-check",
+  "file": "ops/queue/nextu-next-2010haoc-hdmi-aoc-10m-direction-check.md",
+  "manuscript": "ops/queue/nextu-next-2010haoc-hdmi-aoc-10m-direction-check.md",
+  "evidence": "ops/queue/evidence/nextu-next-2010haoc-hdmi-aoc-10m-direction-check.md",
+  "images": [
+   "ops/queue/images/nextu-next-2010haoc-hdmi-aoc-10m-direction-check/wo-hero.webp",
+   "ops/queue/images/nextu-next-2010haoc-hdmi-aoc-10m-direction-check/wo-plug.webp",
+   "ops/queue/images/nextu-next-2010haoc-hdmi-aoc-10m-direction-check/wo-coil.webp",
+   "ops/queue/images/nextu-next-2010haoc-hdmi-aoc-10m-direction-check/wo-bend.webp",
+   "ops/queue/images/nextu-next-2010haoc-hdmi-aoc-10m-direction-check/wo-clip.webp",
+   "ops/queue/images/nextu-next-2010haoc-hdmi-aoc-10m-direction-check/wo-thick.webp"
+  ],
+  "preparedAt": "2026-12-05T04:25:00Z",
+  "verifiedAt": "2026-12-05T04:09:00Z",
+  "creatorSessionId": "2026-12-05_TFbwzFJDhiyHVa9X",
+  "owner": "claude",
+  "slot": "20261205-1300-shop",
+  "imageProvider": "chatgpt-web",
+  "sourceURL": "https://www.coupang.com/vp/products/1366699980?itemId=5009013147&vendorItemId=70408390402",
+  "issuedURI": "https://link.coupang.com/a/jd31zmZvKS",
+  "coupangChannel": "whereonott",
+  "productTier": "core",
+  "productName": "넥스트유 HDMI 2.0v AOC 하이브리드 광케이블 NEXT-2010HAOC",
+  "option": "10m × 1개",
+  "verifyTokens": [
+   "NEXT-2010HAOC",
+   "1366699980 - 5009013147",
+   "10m × 1개"
+  ]
+ }
 ]
